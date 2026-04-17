@@ -1,0 +1,26 @@
+{
+  "name": "new_playwright-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+   "verifyurl":"npx playwright test verifyUrl.spec.ts --project=chromium --headed",
+   "identify":"npx playwright test identifyElements.spec.ts --project=chromium --headed",
+   "linkss":"npx playwright test links.spec.ts --project=chromium --headed",
+   "checkbox":"npx playwright test checkBox.spec.ts --project=chromium --headed",
+   "radiobutton":"npx playwright test radioButton.spec.ts --project=chromium --headed",
+   "dropdown":"npx playwright test dropdownlist.spec.ts --project=chromium --headed",
+   "alerts":" npx playwright test alertsLinks.spec.ts --project=chromium --headed",
+   "frames":"npx playwright test frames.spec.ts --project=chromium --headed"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.5"
+    
+  }
+}
